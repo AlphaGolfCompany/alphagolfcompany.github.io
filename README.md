@@ -1,13 +1,6 @@
-# alphagolfcompany.github.io
-
-하이엔드 골프아카데미
-
----
+# [(주)알파골프컴퍼니].github.io
 
 ## 공고 (Notice)
 
-### Under Construction
+**홈페이지 작업중입니다. 현재 등록된 내용이 없습니다.**
 
-* **문의 :** aceogolfcxc@gmail.com
-* **상호 :** 주식회사 알파골프컴퍼니
-* **본점주소 :** 경기도 남양주시 다산순환로 20, 에이씨동 비1-0056호(다산동)
